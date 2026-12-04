@@ -82,11 +82,11 @@ A serial Entrepreneur with a strong passion for self-improvement. I have strong 
 
 ### 📕 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [can i give you a rodent hug in this trying time](https://suvozy.tumblr.com/post/826627750510084096)
+- [Sketching some bears from the bear cam! 🐻🐟](https://suvozy.tumblr.com/post/823680167300005888)
+- [🙂&amp;zwj;&amp;harr;️](https://suvozy.tumblr.com/post/823633836574441472)
 - [My First Blog](https://dev.to/suvozy/my-first-blog-e2l)
-- [Features](https://medium.com/rimeofficial/features-ef457d77122f?source=rss-78a957ffb71c------2)
-- [Business](https://medium.com/%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0/business-ffaa41747e3?source=rss-78a957ffb71c------2)
-- [No Password](https://medium.com/postmaster/no-password-4f4fa332d51a?source=rss-78a957ffb71c------2)
-- [We are back with your personalized, self-creating page](https://medium.com/postmaster/we-are-back-with-your-personalized-self-creating-page-811dce4bb618?source=rss-78a957ffb71c------2)
+- [“hum kya chahte, azadi” #independenceday #fascist #india...](https://suvozy.tumblr.com/post/626502731168890880)
 <!-- BLOG-POST-LIST:END -->
 
 ---
