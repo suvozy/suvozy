@@ -83,10 +83,10 @@ A serial Entrepreneur with a strong passion for self-improvement. I have strong 
 ### 📕 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
 - [can i give you a rodent hug in this trying time](https://suvozy.tumblr.com/post/826627750510084096)
+- [Suvo Aarohan](https://suvozy.medium.com/suvo-aarohan-41d538ba3b06?source=rss-78a957ffb71c------2)
+- [Suvo Aarohan](https://suvozy.tumblr.com/post/836866316882329600)
 - [Sketching some bears from the bear cam! 🐻🐟](https://suvozy.tumblr.com/post/823680167300005888)
 - [🙂&amp;zwj;&amp;harr;️](https://suvozy.tumblr.com/post/823633836574441472)
-- [My First Blog](https://dev.to/suvozy/my-first-blog-e2l)
-- [“hum kya chahte, azadi” #independenceday #fascist #india...](https://suvozy.tumblr.com/post/626502731168890880)
 <!-- BLOG-POST-LIST:END -->
 
 ---
