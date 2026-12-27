@@ -82,11 +82,11 @@ A serial Entrepreneur with a strong passion for self-improvement. I have strong 
 
 ### 📕 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Nano Flux: Kitbashing a Skin for a Hotter 2035](https://suvozy.medium.com/nano-flux-kitbashing-a-skin-for-a-hotter-2035-ebd834dba219?source=rss-78a957ffb71c------2)
+- [A mirror that shows you a number and won’t say what it means](https://medium.com/design-iit-gandhinagar/a-mirror-that-shows-you-a-number-and-wont-say-what-it-means-b25ef2608e1a?source=rss-78a957ffb71c------2)
+- [A mirror that shows you a number and won&amp;rsquo;t say what it means](https://suvozy.tumblr.com/post/837036876459311104)
+- [Nano Flux: Kitbashing a Skin for a Hotter 2035](https://medium.com/design-iit-gandhinagar/nano-flux-kitbashing-a-skin-for-a-hotter-2035-ebd834dba219?source=rss-78a957ffb71c------2)
 - [Nano Flux: Kitbashing a Skin for a Hotter 2035](https://suvozy.tumblr.com/post/836969656798576640)
 - [can i give you a rodent hug in this trying time](https://suvozy.tumblr.com/post/826627750510084096)
-- [Suvo Aarohan](https://suvozy.medium.com/suvo-aarohan-41d538ba3b06?source=rss-78a957ffb71c------2)
-- [Suvo Aarohan](https://suvozy.tumblr.com/post/836866316882329600)
 <!-- BLOG-POST-LIST:END -->
 
 ---
